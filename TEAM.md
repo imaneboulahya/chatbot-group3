@@ -7,7 +7,7 @@
 | Boulahya Imane | Project Leader | @imaneboulahya |
 | Warda | Team Member | @wardaachahoude-oss |
 | Youssef | Team Member | @github-username |
-| Hajar | Team Member | @hajaradiouane3-pixel |
+| Hajar Adiouane | Team Member | @hajaradiouane3-pixel |
 | Ilyas | Team Member | @llyas-basit |
 
 ## Team Motto
