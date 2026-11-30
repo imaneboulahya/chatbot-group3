@@ -4,11 +4,11 @@
 
 | First Name & Last Name | Role | GitHub |
 |---|---|---|
-| Boulahya Imane | Project Leader | @your-github-username |
-| Warda | Team Member | @github-username |
+| Boulahya Imane | Project Leader | @imaneboulahya |
+| Warda | Team Member | @wardaachahoude-oss |
 | Youssef | Team Member | @github-username |
-| Hajar | Team Member | @github-username |
-| Ilyas | Team Member | @github-username |
+| Hajar | Team Member | @hajaradiouane3-pixel |
+| Ilyas | Team Member | @llyas-basit |
 
 ## Team Motto
 
